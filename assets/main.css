@@ -356,6 +356,7 @@ h2 {
   font-size: 18px;
   letter-spacing: -0.035em;
   word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 .stopdata:hover strong {
   color: var(--blue);
@@ -585,9 +586,18 @@ select,
   justify-content: space-between;
 }
 .found button:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
   gap: 10px;
   text-align: left;
   word-break: keep-all;
+}
+.found button:first-child span {
+  min-width: 0;
+}
+.found .add,
+.found img {
+  flex: none;
 }
 .found small {
   display: block;
@@ -782,7 +792,7 @@ select,
     width: 100%;
   }
   .scroll {
-    padding: 16px 15px 95px 8px;
+    padding: 16px 15px 20px 8px;
   }
   .stopdata img {
     width: 72px;
@@ -796,16 +806,40 @@ select,
     margin-left: 0;
   }
   .budget {
+    width: calc(100% - 120px);
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 0 9px;
+    text-align: left;
     height: 64px;
-    padding: 0 16px;
+    padding: 9px 12px;
+  }
+  .budget .wallet {
+    grid-row: 1 / 3;
+  }
+  .budget > span:nth-child(2) {
+    font-size: 12px;
+    color: var(--muted);
   }
   .budget b {
-    font-size: 18px;
+    margin: 0;
+    font-size: 17px;
+    grid-area: 2 / 2;
+  }
+  .budget > svg {
+    grid-area: 1 / 3 / 3 / 4;
+  }
+  .list .switch {
+    bottom: 10px;
+    left: auto;
+    right: 12px;
+    width: 102px;
+    padding: 0;
+    transform: none;
   }
   .switch {
     display: flex;
     position: absolute;
-    bottom: 75px;
     left: 50%;
     transform: translateX(-50%);
     height: 44px;
@@ -842,14 +876,8 @@ select,
   .toast {
     bottom: 125px;
   }
-  .stopdata:focus-visible {
-    scroll-margin-bottom: 110px;
-  }
   .mapwrap {
     width: 100%;
-  }
-  .list .scroll {
-    scroll-padding-bottom: 72px;
   }
 }
 @media (max-width: 370px) {
@@ -885,7 +913,18 @@ select,
     gap: 7px;
   }
   .budget {
-    font-size: 14px;
+    grid-template-columns: 0 1fr auto;
+    column-gap: 4px;
+  }
+  .budget .wallet {
+    display: none;
+  }
+  .budget > span:nth-child(2) {
+    grid-column: 2;
+  }
+  .found img {
+    width: 46px;
+    height: 46px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -910,12 +949,6 @@ select,
   }
   .tabs {
     scroll-padding: 5px;
-  }
-  .switch {
-    bottom: 78px;
-  }
-  .list .scroll {
-    padding-bottom: 100px;
   }
 }
 .stats button:focus-visible {

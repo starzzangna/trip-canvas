@@ -216,13 +216,22 @@ test("스마트폰과 소형 화면의 접근성, 검색 결과 전체 너비", 
   expect(
     report.violations.map((v) => [v.id, v.nodes[0]?.failureSummary]),
   ).toEqual([]);
+  const list = await page.locator(".scroll").boundingBox();
+  const toggle = await b(page, "지도 보기").boundingBox();
+  expect(list!.y + list!.height).toBeLessThanOrEqual(toggle!.y);
   await b(page, "장소 추가").click();
-  await expect(b(page, "창덕궁 추가")).toBeVisible();
+  await expect(b(page, "동대문디자인플라자 추가")).toBeVisible();
+  await page.evaluate(() => document.fonts.ready.then(() => true));
   expect(
-    await page
-      .locator("dialog")
-      .evaluate((el) => el.scrollWidth <= el.clientWidth),
+    await page.locator("dialog, .results, .found").evaluateAll((rows) =>
+      rows.every((el) => el.scrollWidth <= el.clientWidth),
+    ),
   ).toBeTruthy();
+  await b(page, "동대문디자인플라자 추가").click();
+  await expect(b(page, /오늘의 예상 경비/)).toContainText("48,000원");
+  expect(await page.locator(".scroll").evaluate(
+    (el) => el.scrollWidth <= el.clientWidth,
+  )).toBeTruthy();
 });
 test("사본 교체 확인 전까지 원본 보존, 교체 후 새로고침 복원", async ({
   page,
