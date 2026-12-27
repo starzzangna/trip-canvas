@@ -1,0 +1,133 @@
+{
+  "env": {
+    "browser": "159.0.8154.113",
+    "node": "v24.24.0",
+    "viewport": "1366x840",
+    "dpr": 1,
+    "network": "localhost, no throttling",
+    "runs": 5
+  },
+  "median": {
+    "SSR": {
+      "fcp": 88,
+      "lcp": 224,
+      "mounted": 136,
+      "map": 348
+    },
+    "CSR": {
+      "fcp": 116,
+      "lcp": 116,
+      "mounted": 42,
+      "map": 302
+    }
+  },
+  "records": [
+    {
+      "mode": "SSR",
+      "run": 1,
+      "fcp": 408,
+      "lcp": 444,
+      "element": "IMG",
+      "mounted": 206,
+      "map": 581
+    },
+    {
+      "mode": "CSR",
+      "run": 1,
+      "fcp": 120,
+      "lcp": 120,
+      "element": "IMG",
+      "mounted": 44,
+      "map": 306
+    },
+    {
+      "mode": "CSR",
+      "run": 2,
+      "fcp": 116,
+      "lcp": 116,
+      "element": "IMG",
+      "mounted": 44,
+      "map": 302
+    },
+    {
+      "mode": "SSR",
+      "run": 2,
+      "fcp": 88,
+      "lcp": 224,
+      "element": "IMG",
+      "mounted": 127,
+      "map": 339
+    },
+    {
+      "mode": "SSR",
+      "run": 3,
+      "fcp": 76,
+      "lcp": 176,
+      "element": "IMG",
+      "mounted": 92,
+      "map": 328
+    },
+    {
+      "mode": "CSR",
+      "run": 3,
+      "fcp": 104,
+      "lcp": 104,
+      "element": "IMG",
+      "mounted": 41,
+      "map": 290
+    },
+    {
+      "mode": "CSR",
+      "run": 4,
+      "fcp": 108,
+      "lcp": 108,
+      "element": "IMG",
+      "mounted": 42,
+      "map": 294
+    },
+    {
+      "mode": "SSR",
+      "run": 4,
+      "fcp": 92,
+      "lcp": 228,
+      "element": "IMG",
+      "mounted": 136,
+      "map": 348
+    },
+    {
+      "mode": "SSR",
+      "run": 5,
+      "fcp": 88,
+      "lcp": 220,
+      "element": "IMG",
+      "mounted": 139,
+      "map": 376
+    },
+    {
+      "mode": "CSR",
+      "run": 5,
+      "fcp": 120,
+      "lcp": 236,
+      "element": "IMG",
+      "mounted": 42,
+      "map": 341
+    }
+  ],
+  "mobile": {
+    "before": [],
+    "after": [
+      [
+        "seoul.webp",
+        1158286
+      ],
+      [
+        "ClfAEzMa.js",
+        1029054
+      ],
+      [
+        "seoul.webp",
+        1158286
+      ]
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "env": {
+    "browser": "159.0.8154.113",
+    "node": "v24.24.0",
+    "viewport": "1366x840",
+    "dpr": 1,
+    "network": "localhost, no throttling",
+    "runs": 5
+  },
+  "median": {
+    "SSR": {
+      "fcp": 88,
+      "lcp": 220,
+      "mounted": 94,
+      "map": 325
+    },
+    "CSR": {
+      "fcp": 128,
+      "lcp": 244,
+      "mounted": 44,
+      "map": 335
+    }
+  },
+  "records": [
+    {
+      "mode": "SSR",
+      "run": 1,
+      "fcp": 424,
+      "lcp": 440,
+      "element": "IMG",
+      "mounted": 109,
+      "map": 618
+    },
+    {
+      "mode": "CSR",
+      "run": 1,
+      "fcp": 132,
+      "lcp": 132,
+      "element": "IMG",
+      "mounted": 46,
+      "map": 335
+    },
+    {
+      "mode": "CSR",
+      "run": 2,
+      "fcp": 128,
+      "lcp": 244,
+      "element": "IMG",
+      "mounted": 41,
+      "map": 314
+    },
+    {
+      "mode": "SSR",
+      "run": 2,
+      "fcp": 88,
+      "lcp": 220,
+      "element": "IMG",
+      "mounted": 95,
+      "map": 325
+    },
+    {
+      "mode": "SSR",
+      "run": 3,
+      "fcp": 84,
+      "lcp": 216,
+      "element": "IMG",
+      "mounted": 94,
+      "map": 320
+    },
+    {
+      "mode": "CSR",
+      "run": 3,
+      "fcp": 140,
+      "lcp": 256,
+      "element": "IMG",
+      "mounted": 47,
+      "map": 327
+    },
+    {
+      "mode": "CSR",
+      "run": 4,
+      "fcp": 128,
+      "lcp": 244,
+      "element": "IMG",
+      "mounted": 44,
+      "map": 363
+    },
+    {
+      "mode": "SSR",
+      "run": 4,
+      "fcp": 72,
+      "lcp": 208,
+      "element": "IMG",
+      "mounted": 94,
+      "map": 327
+    },
+    {
+      "mode": "SSR",
+      "run": 5,
+      "fcp": 88,
+      "lcp": 220,
+      "element": "IMG",
+      "mounted": 94,
+      "map": 324
+    },
+    {
+      "mode": "CSR",
+      "run": 5,
+      "fcp": 128,
+      "lcp": 244,
+      "element": "IMG",
+      "mounted": 42,
+      "map": 346
+    }
+  ],
+  "mobile": {
+    "before": [
+      [
+        "CKgb-q3z.js",
+        1057305
+      ]
+    ],
+    "after": [
+      [
+        "CKgb-q3z.js",
+        1057305
+      ],
+      [
+        "seoul.webp",
+        1158286
+      ],
+      [
+        "CKgb-q3z.js",
+        1057305
+      ],
+      [
+        "seoul.webp",
+        1158286
+      ]
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "trip-canvas",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "build:pages": "node scripts/pages.mjs",
+    "test:pages": "playwright test --config=playwright.pages.ts",
+    "dev": "nuxt dev --port 4188",
+    "build": "nuxt build",
+    "start": "node .output/server/index.mjs",
+    "typecheck": "nuxt typecheck",
+    "lint": "eslint .",
+    "unit": "node --test tests/*.test.ts",
+    "test": "playwright test",
+    "bench": "node scripts/bench.mjs",
+    "verify": "pnpm lint && pnpm typecheck && pnpm unit && pnpm build && pnpm test"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.0.0",
+    "@pinia/nuxt": "^0.11.0",
+    "@tanstack/vue-query": "^5.90.0",
+    "maplibre-gl": "^5.15.0",
+    "nuxt": "4.7.1",
+    "pinia": "^3.0.0",
+    "pretendard": "1.3.9",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^24",
+    "@vue/compiler-sfc": "^3.5.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8",
+    "vue-tsc": "^3"
+  }
+}
